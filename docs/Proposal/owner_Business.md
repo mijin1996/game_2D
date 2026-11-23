@@ -1,31 +1,34 @@
 # 사업 검토 — BunnyRunning
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planning_Concept.md) · [시스템](planning_System.md) · [전투·개체](planning_Combat_Entity.md) · [레벨 디자인](planning_LevelDesign.md) · [밸런스](planning_Balance.md) · 사업·운영: **사업 검토** · [요구사항·로드맵](planning_Requirements.md) · [Business Model](planning_Monetization.md) · [서버·데이터](dev_Server_Data.md) · [리소스](design_Resources.md) · [로그·지표](planning_Analytics.md) · [QA·출시](qa_QA_Release.md) · [라이브 운영](ops_LiveOps.md) · [사업화·법무](owner_Business_Legal.md) · [needFix](common_needFix.md)
+> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: **사업 검토** · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보** · 문서 번호 `D01-BIZ` · 버전 v1.0 · 상태 `Draft` · 담당 대표 · 기획자 · 최종 수정 2026-11-21 · 관련 문서 [컨셉](planning_Concept.md) · [Business Model](planning_Monetization.md) · [사업화·법무](owner_Business_Legal.md)
+> **문서 정보**
+
+| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
+|---|---|---|---|---|---|---|
+| `D01-BIZ` | v1.1 | `Draft` | 대표 | 기획자 | 2026-11-23 | [컨셉](planner_Concept.md) · [Business Model](planner_Monetization.md) · [사업화·법무](owner_Legal.md) |
 
 **변경 이력**
 
 | 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
 |---|---|---|---|---|---|
-| v1.0 | 2026-11-21 | 최초 작성 | — | 대표 | — |
 
 ---
 
 ## 1. 목적
-이 게임을 **출시까지 만들 가치가 있는지** 판단하는 문서예요. 나중에 사업계획서 · 정부지원사업 신청서의 원본으로도 써요.
-게임 내용은 [컨셉](planning_Concept.md)에, 정해야 할 것은 [needFix](common_needFix.md) 8절에 있어요. 이 문서의 숫자는 **목표 · 가정**이에요.
+이 게임을 **출시까지 만들 가치가 있는지** 판단하는 문서임. 나중에 사업계획서 · 정부지원사업 신청서의 원본으로도 씀.
+게임 내용은 [컨셉](planner_Concept.md)에, 정해야 할 것은 [needFix](common_needFix.md) 8절에 있음. 이 문서의 숫자는 **목표 · 가정**임.
 
 ## 2. 한 장 요약
 | 항목 | 내용 | 상태 |
 |---|---|---|
-| 게임 이름 | BunnyRunning | 확정 (상표 확인 필요 → [사업화 · 법무](owner_Business_Legal.md)) |
-| 한 줄 정의 | 누르는 시간만큼 뛰어오르는 토끼가 발판을 건너고 당근으로 달팽이를 물리치는 2D 무한 러너 | 확정 ([컨셉](planning_Concept.md)) |
+| 게임 이름 | BunnyRunning | 확정 (상표 확인 필요 → [사업화 · 법무](owner_Legal.md)) |
+| 한 줄 정의 | 누르는 시간만큼 뛰어오르는 토끼가 발판을 건너고 당근으로 달팽이를 물리치는 2D 무한 러너 | 확정 ([컨셉](planner_Concept.md)) |
 | 최종 방향 | 한 손 · **30 ~ 45초** 고회전 기록 도전, "아깝다, 한 판 더" | needFix §7 결정 |
 | 장르 | 하이퍼 ~ 하이브리드 캐주얼 러너 | 확정 |
 | 플랫폼 · 유통 | **앱인토스(토스 미니앱 · WebGL)** — SDK 연동됨 / itch.io · Game Jolt — 소개 자료 있음 (`StoreImages/`) | 채널 우선순위 결정 → [F-01](common_needFix.md#8-정할-것) |
 | 타깃 | 한 손으로 틈틈이 즐기는 모바일 캐주얼 유저, 광고 기반 무료 게임 이용자 | 확정 |
-| 수익 모델 | 광고 (배너 · 전면 · 보상형 이어하기) → [Business Model](planning_Monetization.md) | 확정 방향 |
+| 수익 모델 | 광고 (배너 · 전면 · 보상형 이어하기) → [Business Model](planner_Monetization.md) | 확정 방향 |
 
 ## 3. 유통 채널 비교
 | 채널 | 수익 | 장점 | 확인할 것 |
@@ -35,7 +38,7 @@
 | Google Play · App Store | 광고 네트워크 · 인앱결제 | 가장 큰 시장 | 광고 SDK 교체 필요 (토스 SDK는 앱인토스 전용) |
 
 ## 4. 경쟁작 비교
-> 유형으로 적었어요. 실제 게임 3개를 골라 채워 주세요 → [F-02](common_needFix.md#8-정할-것)
+> 유형으로 적었음. 실제 경쟁작 3개 선정 및 작성 필요 (담당: 대표, 협업: 기획자) → [F-02](common_needFix.md#8-정할-것)
 
 | 유형 | 보통의 Business Model | 이 게임의 차별점 |
 |---|---|---|
@@ -46,7 +49,7 @@
 ## 5. 목표 지표 (KPI) — 가정
 | 지표 | 목표 (예시값) | 확인 방법 |
 |---|---|---|
-| 한 판 평균 시간 | 30 ~ 45초 | [로그](planning_Analytics.md) `evt_run_end.play_sec` (needFix [S-14](common_needFix.md)) |
+| 한 판 평균 시간 | 30 ~ 45초 | [로그](planner_Analytics.md) `evt_run_end.play_sec` (needFix [S-14](common_needFix.md)) |
 | 하루 1인당 판 수 | 8판 | `evt_run_start` |
 | D1 재접속률 | 25% | `evt_session_start` |
 | 전면 광고 노출 / DAU | 2회 | `evt_ad_show` |
@@ -56,10 +59,10 @@
 | 항목 | 내용 |
 |---|---|
 | 인건비 | 1인 (기획 · 개발 겸임) |
-| 에셋 | 무료 · 구매 에셋 → [리소스](design_Resources.md) 라이선스 확인 |
+| 에셋 | 무료 · 구매 에셋 → [리소스](designer_Resources.md) 라이선스 확인 |
 | 유통 | 앱인토스 입점 비용 · 조건 확인, itch.io · Game Jolt 무료 |
 | 서버 | 없음 (기록은 기기 저장) |
-| 사업자 · 법무 | [사업화 · 법무](owner_Business_Legal.md) |
+| 사업자 · 법무 | [사업화 · 법무](owner_Legal.md) |
 
 ## 7. 개략 일정
 **[타임라인] 출시까지 (제안)**

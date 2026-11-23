@@ -1,20 +1,23 @@
 # Business Model — BunnyRunning
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planning_Concept.md) · [시스템](planning_System.md) · [전투·개체](planning_Combat_Entity.md) · [레벨 디자인](planning_LevelDesign.md) · [밸런스](planning_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planning_Requirements.md) · **Business Model** · [서버·데이터](dev_Server_Data.md) · [리소스](design_Resources.md) · [로그·지표](planning_Analytics.md) · [QA·출시](qa_QA_Release.md) · [라이브 운영](ops_LiveOps.md) · [사업화·법무](owner_Business_Legal.md) · [needFix](common_needFix.md)
+> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · **Business Model** · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보** · 문서 번호 `D07-BM` · 버전 v1.0 · 상태 `Draft` · 담당 기획자 · 대표 · 최종 수정 2026-11-21 · 관련 문서 [밸런스](planning_Balance.md) · [서버·데이터](dev_Server_Data.md)
+> **문서 정보**
+
+| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
+|---|---|---|---|---|---|---|
+| `D07-BM` | v1.1 | `Draft` | 기획자 | 대표 (승인) | 2026-11-23 | [밸런스](planner_Balance.md) · [서버·데이터](developer_Server_Data.md) |
 
 **변경 이력**
 
 | 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
 |---|---|---|---|---|---|
-| v1.0 | 2026-11-21 | 최초 작성 | — | 기획자 | — |
 
 ---
 
 ## 1. 목적
-**어떻게 돈을 벌고, 코인이 어떻게 도는지** 정하는 문서예요.
-> 지금 구현: 토스 광고 매니저 `AM`이 있지만 **부르는 곳이 없어** 광고가 나오지 않아요 (needFix [S-01](common_needFix.md)). 코인은 점수 · 레벨업에만 쓰여요.
+**어떻게 돈을 벌고, 코인이 어떻게 도는지** 정하는 문서임.
+> 지금 구현: 토스 광고 매니저 `AM`이 있지만 **부르는 곳이 없어** 광고가 나오지 않음 (needFix [S-01](common_needFix.md)). 코인은 점수 · 레벨업에만 쓰임.
 
 ## 2. Business Model 구조
 | 항목 | 결정 | 이유 |
@@ -78,7 +81,7 @@ gantt
 | 개발 (지금) | `ait-ad-test-banner-id` | `ait-ad-test-interstitial-id` | `ait-ad-test-rewarded-id` (주석) |
 | 출시 | 앱인토스 콘솔에서 발급 | 발급 | 발급 |
 
-> 출시 빌드에 테스트 ID가 남지 않게, ID는 씬 값이 아니라 **빌드 설정(개발 / 출시)**으로 나눠요 ([REQ_111](planning_Requirements.md)).
+> 출시 빌드에 테스트 ID가 남지 않게, ID는 씬 값이 아니라 **빌드 설정(개발 / 출시)**으로 나눔 ([REQ_111](planner_Requirements.md)).
 
 ## 6. 매출 시뮬레이션 (가정)
 ```
@@ -90,7 +93,7 @@ gantt
   배너   : 1인 하루 노출 약 8회 × 1,000 ÷ 1,000 × eCPM ₩300          = ₩2,400
   합계 약 ₩18,000 / 일 → 약 ₩54만 / 월
 ```
-> eCPM과 정산 비율은 **앱인토스 광고 조건에 따라 달라요.** 위 값은 계산 방법을 보여 주는 가정이에요 → 입점 조건 확인 후 바꿔 넣어요.
+> eCPM과 정산 비율은 **앱인토스 광고 조건에 따라 다름.** 위 값은 계산 방법을 보여 주는 가정임 → 입점 조건 확인 후 값 교체 필요.
 
 ## 7. 예외 처리
 | 상황 | 처리 |

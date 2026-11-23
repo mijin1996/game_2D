@@ -1,19 +1,22 @@
 # QA · 출시 체크리스트 — BunnyRunning
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planning_Concept.md) · [시스템](planning_System.md) · [전투·개체](planning_Combat_Entity.md) · [레벨 디자인](planning_LevelDesign.md) · [밸런스](planning_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planning_Requirements.md) · [Business Model](planning_Monetization.md) · [서버·데이터](dev_Server_Data.md) · [리소스](design_Resources.md) · [로그·지표](planning_Analytics.md) · **QA·출시** · [라이브 운영](ops_LiveOps.md) · [사업화·법무](owner_Business_Legal.md) · [needFix](common_needFix.md)
+> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · **QA·출시** · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보** · 문서 번호 `D11-QA` · 버전 v1.0 · 상태 `Draft` · 담당 QA · 최종 수정 2026-11-21 · 관련 문서 [시스템](planning_System.md) · [사업화·법무](owner_Business_Legal.md)
+> **문서 정보**
+
+| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
+|---|---|---|---|---|---|---|
+| `D11-QA` | v1.1 | `Draft` | QA 테스터 | 클라이언트 개발자 | 2026-11-23 | [시스템](planner_System.md) · [사업화·법무](owner_Legal.md) |
 
 **변경 이력**
 
 | 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
 |---|---|---|---|---|---|
-| v1.0 | 2026-11-21 | 최초 작성 | — | QA | — |
 
 ---
 
 ## 1. 목적
-**출시해도 되는 상태인지** 판정하는 문서예요.
+**출시해도 되는 상태인지** 판정하는 문서임.
 
 ## 2. 버그 등급
 | 등급 | 기준 | 출시 조건 |
@@ -33,10 +36,10 @@
 | `TC_006` | 발판 끝을 지난 직후 점프 | 점프 됨 (코요테 타임) | [S-16](common_needFix.md) | 보통 |
 | `TC_007` | 앱 켜고 첫 2판 사망 | 전면 광고 없음 | [S-17](common_needFix.md) | 높음 |
 | `TC_008` | 3번째 사망 | 전면 광고 1번, 닫으면 게임오버 창 | [S-01](common_needFix.md) | 치명 |
-| `TC_009` | 배너 표시 중 플레이 | 점프 · 공격 버튼이 가려지지 않음 | [Business Model](planning_Monetization.md) §4 | 치명 |
-| `TC_010` | 비행기 모드에서 게임오버 | 광고 없이 진행, 이어하기 버튼 비활성 | [Business Model](planning_Monetization.md) §7 | 보통 |
-| `TC_011` | 출시 빌드에서 광고 ID 확인 | 테스트 ID(`ait-ad-test-*`) 없음 | [REQ_111](planning_Requirements.md) | 치명 |
-| `TC_012` | 게임오버 → 다시 시작 30번 | 크래시 · 느려짐 없음 (오브젝트 풀) | [밸런스](planning_Balance.md) §4 | 치명 |
+| `TC_009` | 배너 표시 중 플레이 | 점프 · 공격 버튼이 가려지지 않음 | [Business Model](planner_Monetization.md) §4 | 치명 |
+| `TC_010` | 비행기 모드에서 게임오버 | 광고 없이 진행, 이어하기 버튼 비활성 | [Business Model](planner_Monetization.md) §7 | 보통 |
+| `TC_011` | 출시 빌드에서 광고 ID 확인 | 테스트 ID(`ait-ad-test-*`) 없음 | [REQ_111](planner_Requirements.md) | 치명 |
+| `TC_012` | 게임오버 → 다시 시작 30번 | 크래시 · 느려짐 없음 (오브젝트 풀) | [밸런스](planner_Balance.md) §4 | 치명 |
 
 ## 4. 환경 기준 (정할 것 → [F-08](common_needFix.md#8-정할-것))
 | 항목 | 제안 |
@@ -57,6 +60,6 @@
 
 ## 6. 출시 판정
 - [ ] 치명 버그 0
-- [ ] [리소스](design_Resources.md) 라이선스 전부 확인
-- [ ] [사업화 · 법무](owner_Business_Legal.md) 전 항목 완료
+- [ ] [리소스](designer_Resources.md) 라이선스 전부 확인
+- [ ] [사업화 · 법무](owner_Legal.md) 전 항목 완료
 - [ ] 개발용 패키지 제거 확인 ([F-06](common_needFix.md))

@@ -1,16 +1,18 @@
 # 시스템 — 러너 · 발판 · 성장 · 광고
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planning_Concept.md) · **시스템** · [전투·개체](planning_Combat_Entity.md) · [레벨 디자인](planning_LevelDesign.md) · [밸런스](planning_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planning_Requirements.md) · [Business Model](planning_Monetization.md) · [서버·데이터](dev_Server_Data.md) · [리소스](design_Resources.md) · [로그·지표](planning_Analytics.md) · [QA·출시](qa_QA_Release.md) · [라이브 운영](ops_LiveOps.md) · [사업화·법무](owner_Business_Legal.md) · [needFix](common_needFix.md)
+> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · **시스템** · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 > 관련 코드: `Player.cs` · `PlayerInput.cs` · `PlatformSpawner.cs` · `Platform.cs` · `Coin.cs` · `GM.cs` · `LM.cs` · `SM.cs` · `SCM.cs` · `AM.cs`
 
-> **문서 정보** · 문서 번호 `D03-SYSTEM` · 버전 v1.0 · 상태 `Review` · 담당 기획자 · 클라이언트 개발자 · 최종 수정 2026-11-21 · 관련 문서 [전투·개체](planning_Combat_Entity.md) · [Business Model](planning_Monetization.md)
+> **문서 정보**
+
+| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
+|---|---|---|---|---|---|---|
+| `D03-SYSTEM` | v1.1 | `Review` | 기획자 | 클라이언트 개발자 | 2026-11-23 | [전투·개체](planner_Combat_Entity.md) · [Business Model](planner_Monetization.md) |
 
 **변경 이력**
 
 | 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
 |---|---|---|---|---|---|
-| v0.9 | 2026-11-20 | 기존 문서 (자세한 기록은 git 커밋) | — | 기획자 | — |
-| v1.0 | 2026-11-21 | 문서 정보 · 변경 이력 · 문서 번호 추가, 사업 · 운영 문서와 연결 | — | 기획자 | 문서만 |
 
 ---
 
@@ -114,7 +116,7 @@ stateDiagram-v2
 | C | 점수 | 코인 점수 | `Score Text` · 194.9 ~ 443.1, 24 ~ 100.1 |
 | D | 게임오버 글자 (게임오버 때만 켜짐) | 게임오버 창 | `Gameover Text (1)` · 172.5 ~ 472.5, 193.2 ~ 242.2 |
 
-점프는 버튼이 없고 **화면 아무 곳이나 터치**해요 (누르는 시간 = 높이).
+점프는 버튼이 없고 **화면 아무 곳이나 터치**함 (누르는 시간 = 높이).
 
 ## 2. 상태 머신
 
@@ -145,7 +147,7 @@ stateDiagram-v2
 ## 3. 작동 로직
 ### 3-1. 입력 (`PlayerInput`)
 
-> 세부 조건(코드 기준)은 [부록 A-1](#a-1-입력-playerinput)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-1](#a-1-입력-playerinput)에 있음.
 
 ### 3-2. 점프
 
@@ -199,7 +201,7 @@ flowchart TD
   classDef endc fill:#6B7280,color:#fff,stroke:#6B7280
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-2](#a-2-점프)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-2](#a-2-점프)에 있음.
 
 ### 3-3. 공격
 
@@ -240,7 +242,7 @@ flowchart TD
      |<------ 5s x 12 = 60 ------>|  아무것도 안 맞으면 5초 뒤 제거
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-3](#a-3-공격)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-3](#a-3-공격)에 있음.
 
 ### 3-4. 발판 생성 (오브젝트 풀 + bag)
 
@@ -293,7 +295,7 @@ result : S C | C S | S C | C S | C S | S C
 S = 달팽이 발판 · C = 코인 발판
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-4](#a-4-발판-생성-오브젝트-풀--bag)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-4](#a-4-발판-생성-오브젝트-풀--bag)에 있음.
 
 ### 3-5. 코인 · 점수 · 레벨
 
@@ -327,7 +329,7 @@ flowchart TD
   classDef endc fill:#6B7280,color:#fff,stroke:#6B7280
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-5](#a-5-코인--점수--레벨)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-5](#a-5-코인--점수--레벨)에 있음.
 
 ### 3-6. 게임오버
 
@@ -367,7 +369,7 @@ flowchart TD
   classDef endc fill:#6B7280,color:#fff,stroke:#6B7280
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-6](#a-6-게임오버)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-6](#a-6-게임오버)에 있음.
 
 ### 3-7. 광고 (`AM`)
 
@@ -411,7 +413,7 @@ flowchart TD
   classDef endc fill:#6B7280,color:#fff,stroke:#6B7280
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-7](#a-7-광고-am)에 있어요.
+> 세부 조건(코드 기준)은 [부록 A-7](#a-7-광고-am)에 있음.
 
 ## 4. 예외 처리 (Edge Case) — 현재 동작
 **[구성도] 예외 처리 지도**
@@ -470,7 +472,7 @@ flowchart TB
 ---
 
 ## 부록 A. 세부 조건 (코드 기준)
-본문 흐름도의 조건을 코드 그대로 적은 개발 참고용이에요. 기획 내용은 본문에 있어요.
+본문 흐름도의 조건을 코드 그대로 적은 개발 참고용임. 기획 내용은 본문에 있음.
 
 ### A-1. 입력 (`PlayerInput`)
 ```
