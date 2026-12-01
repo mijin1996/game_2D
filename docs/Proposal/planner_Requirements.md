@@ -1,25 +1,12 @@
 # 요구사항 · 로드맵 — BunnyRunning
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · **요구사항·로드맵** · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
-
-> **문서 정보**
-
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D02-REQ` | v1.1 | `Draft` | 기획자 | 클라이언트 개발자 (공수 산정) | 2026-11-23 | [needFix](common_needFix.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D02-REQ` · v1.1 · `Draft` · 기획자
 
 ## 1. 목적
-**무엇을 · 언제까지 · 어떤 기준으로 완료**할지 정하는 문서임.
+요구사항의 우선순위·일정·완료 기준을 정의합니다.
 - 우선순위: `Must` · `Should` · `Could` · `Won't`
-- 마일스톤: **알파**(기록 루프 정상화) → **베타**(레벨 체감 · 광고) → **출시**(앱인토스)
-- 공수는 1인 개발 추정임.
+- 마일스톤: **알파**(기록 루프 정상화) → **베타**(레벨 체감 · 광고) → **출시**
+- 공수는 1인 개발 추정입니다.
 - 담당은 구현 책임 직무 1개 기준 초안 배정이며 기획자 검토 · 확정 필요 → [N-02](common_needFix.md#9-문서-표준화-점검)
 
 ## 2. 이미 구현된 것
@@ -29,7 +16,6 @@
 | `REQ_002` | 누르는 시간 점프 (최대 5회) | [전투 · 개체](planner_Combat_Entity.md) §2 | 완료 ([S-06](common_needFix.md) 조정 예정) |
 | `REQ_003` | 당근 던지기 · 달팽이 처치 | [전투 · 개체](planner_Combat_Entity.md) §3 · §4 | 완료 |
 | `REQ_004` | 코인 · 레벨업 (코인 5개마다) | [밸런스](planner_Balance.md) §5 | 완료 |
-| `REQ_005` | 광고 매니저 `AM` (토스 SDK, 테스트 ID) | [시스템](planner_System.md) §3-7 | 코드만 있음 (호출 없음) |
 
 ## 3. 출시까지 할 일
 | ID | 기능 | 우선순위 | 마일스톤 | 공수 | 담당 | 관련 | 상태 |
@@ -55,7 +41,6 @@
 |---|---|
 | `REQ_101` | Given 최고 점수 120 / When 이번 판 150으로 끝나면 / Then BEST 150으로 저장되고 앱을 다시 켜도 150이다 |
 | `REQ_104` | Given 발판 끝을 지나 0.1초 안 / When 점프를 누르면 / Then 점프가 된다. 공중 점프는 1번만 된다 |
-| `REQ_107` | Given 실제 기기(토스 앱) / When 3번째 게임오버 / Then 전면 광고가 1번 뜨고, 닫으면 게임오버 창으로 돌아온다 |
 | `REQ_108` | Given 게임오버 / When 이어하기 광고를 끝까지 보면 / Then 같은 점수로 이어서 달리고, 한 판에 1번만 쓸 수 있다 |
 | `REQ_109` | Given 앱을 켠 뒤 첫 2판 / When 죽으면 / Then 전면 광고가 뜨지 않는다 |
 
@@ -64,4 +49,3 @@
 |---|---|---|
 | 알파 | REQ_101 ~ 104 | 한 판 30 ~ 45초, 버그 없음 |
 | 베타 | REQ_105 ~ 110 | 테스트 광고가 규칙대로 뜸, 로그 수집 |
-| 출시 | REQ_111, 113 + [QA · 출시](tester_Release.md) | 앱인토스 심사 통과 |

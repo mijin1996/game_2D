@@ -1,22 +1,9 @@
 # 라이브 운영 — BunnyRunning
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · **라이브 운영** · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
-
-> **문서 정보**
-
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D12-LIVE` | v1.1 | `Draft` | 운영 매니저 | 기획자 | 2026-11-23 | [로그·지표](planner_Analytics.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D12-LIVE` · v1.1 · `Draft` · 운영 매니저
 
 ## 1. 목적
-출시 후 **게임을 어떻게 유지하고 키울지** 정하는 문서임. 1인 운영 · 광고형 러너 기준임.
+출시 후 운영 계획입니다. 1인 운영 · 광고형 러너 기준입니다.
 
 ## 2. 업데이트 주기 (제안)
 | 종류 | 주기 | 내용 |
@@ -39,7 +26,7 @@
 | 당근 축제 | 주말 | 당근 쿨다운 절반 | 값 1개 |
 | 코인 2배 | 출시 첫 주 | 코인 발판 2배 | 값 1개 |
 
-> 값만 바꾸는 이벤트를 빌드 없이 하려면 원격 설정이 필요함. 1차 출시는 빌드 교체 방식으로 운영.
+> 값만 바꾸는 이벤트를 빌드 없이 하려면 원격 설정이 필요합니다. 1차 출시는 빌드 교체 방식으로 운영.
 
 ## 5. 패치노트 양식
 ```
@@ -53,7 +40,7 @@
 |---|---|---|
 | 광고가 너무 많음 | 빈도 규칙 안내, 지표와 함께 검토 | 확인 후 |
 | 기록이 사라졌음 | 기기 저장 한계 안내 ([서버](developer_Server_Data.md) §3) | 24시간 |
-| 버그 신고 | 기기 · 토스 앱 버전 · 재현 방법 → [QA](tester_Release.md) TC 추가 | 확인 후 |
+| 버그 신고 | 기기 · 앱 버전 · 재현 방법 → [QA](tester_Release.md) TC 추가 | 확인 후 |
 
 ## 7. 장애 대응
 | 등급 | 예 | 대응 |

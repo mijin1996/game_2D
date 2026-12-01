@@ -1,23 +1,10 @@
 # 사업 검토 — BunnyRunning
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: **사업 검토** · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
-
-> **문서 정보**
-
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D01-BIZ` | v1.1 | `Draft` | 대표 | 기획자 | 2026-11-23 | [컨셉](planner_Concept.md) · [Business Model](planner_Monetization.md) · [사업화·법무](owner_Legal.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D01-BIZ` · v1.1 · `Draft` · 대표
 
 ## 1. 목적
-이 게임을 **출시까지 만들 가치가 있는지** 판단하는 문서임. 나중에 사업계획서 · 정부지원사업 신청서의 원본으로도 씀.
-게임 내용은 [컨셉](planner_Concept.md)에, 정해야 할 것은 [needFix](common_needFix.md) 8절에 있음. 이 문서의 숫자는 **목표 · 가정**임.
+출시 타당성과 사업 조건을 검토합니다. 사업계획서와 정부지원사업 신청서 작성에 활용합니다.
+게임 내용은 [컨셉](planner_Concept.md)에, 정해야 할 것은 [needFix](common_needFix.md) 8절에 있습니다. 이 문서의 숫자는 **목표 · 가정**입니다.
 
 ## 2. 한 장 요약
 | 항목 | 내용 | 상태 |
@@ -26,16 +13,15 @@
 | 한 줄 정의 | 누르는 시간만큼 뛰어오르는 토끼가 발판을 건너고 당근으로 달팽이를 물리치는 2D 무한 러너 | 확정 ([컨셉](planner_Concept.md)) |
 | 최종 방향 | 한 손 · **30 ~ 45초** 고회전 기록 도전, "아깝다, 한 판 더" | needFix §7 결정 |
 | 장르 | 하이퍼 ~ 하이브리드 캐주얼 러너 | 확정 |
-| 플랫폼 · 유통 | **앱인토스(토스 미니앱 · WebGL)** — SDK 연동됨 / itch.io · Game Jolt — 소개 자료 있음 (`StoreImages/`) | 채널 우선순위 결정 → [F-01](common_needFix.md#8-정할-것) |
+| 플랫폼 · 유통 | itch.io · Game Jolt — 소개 자료 있음 (`StoreImages/`) | 채널 우선순위 결정 → [F-01](common_needFix.md#8-정할-것) |
 | 타깃 | 한 손으로 틈틈이 즐기는 모바일 캐주얼 유저, 광고 기반 무료 게임 이용자 | 확정 |
 | 수익 모델 | 광고 (배너 · 전면 · 보상형 이어하기) → [Business Model](planner_Monetization.md) | 확정 방향 |
 
 ## 3. 유통 채널 비교
 | 채널 | 수익 | 장점 | 확인할 것 |
 |---|---|---|---|
-| 앱인토스 | 토스 광고 (SDK `AITBannerAd` · `AIT.ShowFullScreenAd`) | 토스 사용자에게 바로 노출, 설치 없이 실행 | 입점 자격(사업자 필요 여부) · 심사 기준 · 광고 정산 조건 |
 | itch.io · Game Jolt | 무료 배포 · 후원 | 빠른 공개 · 피드백 | 광고 SDK가 동작하지 않음 → 광고 없는 빌드 따로 |
-| Google Play · App Store | 광고 네트워크 · 인앱결제 | 가장 큰 시장 | 광고 SDK 교체 필요 (토스 SDK는 앱인토스 전용) |
+| Google Play · App Store | 광고 네트워크 · 인앱결제 | 가장 큰 시장 | 광고 SDK 교체 필요 |
 
 ## 4. 경쟁작 비교
 > 유형으로 적었음. 실제 경쟁작 3개 선정 및 작성 필요 (담당: 대표, 협업: 기획자) → [F-02](common_needFix.md#8-정할-것)
@@ -44,7 +30,6 @@
 |---|---|---|
 | 수집형 러너 (쿠키런 류) | 캐릭터 · 펫 판매 | **점프 높이 조절 + 던지는 공격**, 30초짜리 짧은 판 |
 | 원버튼 하이퍼 캐주얼 러너 | 광고 | 공격이 있어 피하기 · 처치를 고름 |
-| 토스 미니게임 | 광고 · 포인트 | 기록 도전형 재도전 |
 
 ## 5. 목표 지표 (KPI) — 가정
 | 지표 | 목표 (예시값) | 확인 방법 |
@@ -60,7 +45,7 @@
 |---|---|
 | 인건비 | 1인 (기획 · 개발 겸임) |
 | 에셋 | 무료 · 구매 에셋 → [리소스](designer_Resources.md) 라이선스 확인 |
-| 유통 | 앱인토스 입점 비용 · 조건 확인, itch.io · Game Jolt 무료 |
+| 유통 | itch.io · Game Jolt 무료 |
 | 서버 | 없음 (기록은 기기 저장) |
 | 사업자 · 법무 | [사업화 · 법무](owner_Legal.md) |
 
@@ -76,10 +61,10 @@ gantt
   레벨업 체감 · 달팽이 점수 (우선순위 2) :a2, after a1, 10d
   광고 연결 · 이어하기 (우선순위 3) :a3, after a2, 7d
   section 출시 준비
-  로그 · QA · 앱인토스 심사 자료 :b1, after a3, 10d
+  로그 · QA · 출시 자료 :b1, after a3, 10d
   사업자 · 입점 신청 :b2, 2026-12-08, 21d
   section 출시
-  앱인토스 출시 :milestone, m1, after b1, 0d
+  출시 :milestone, m1, after b1, 0d
 ```
 
 ## 8. 리스크와 대응
@@ -88,7 +73,6 @@ gantt
 | 광고가 실제로 호출되지 않음 ([S-01](common_needFix.md)) | 출시해도 매출 0 | REQ 우선순위 3 → 출시 전 Must |
 | 5단 점프로 낙사가 거의 없음 ([S-06](common_needFix.md)) | 긴장감 · 재도전 동기 약함 | 2단 점프 + 코요테 타임 ([S-16](common_needFix.md)) |
 | 광고 피로 | 짧은 판 × 잦은 광고 = 이탈 | 첫 1 ~ 2판 광고 없음 ([S-17](common_needFix.md)) |
-| 앱인토스 입점 조건 | 개인이면 입점 불가할 수 있음 | 사업자 등록 시점 결정 ([F-12](common_needFix.md)) |
 | 개발용 패키지가 빌드에 포함 (OpenAI · MCP 플러그인) | 빌드 용량 · 보안 | 출시 빌드에서 제거 ([F-06](common_needFix.md)) |
 
 ## 9. 결정 (Gate P0 → P1)
